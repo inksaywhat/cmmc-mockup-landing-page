@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MNS Group — Book a CMMC Level 2 Assessment Call</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B1D3A;
+    --navy-mid: #132B52;
+    --navy-light: #1A3A6E;
+    --accent: #3B82F6;
+    --accent-bright: #60A5FA;
+    --accent-soft: #EFF6FF;
+    --green: #10B981;
+    --green-soft: #ECFDF5;
+    --amber: #F59E0B;
+    --amber-soft: #FFFBEB;
+    --red-soft: #FEF2F2;
+    --slate: #64748B;
+    --slate-light: #94A3B8;
+    --bg: #F8FAFC;
+    --white: #FFFFFF;
+    --border: #E2E8F0;
+    --text: #1E293B;
+    --text-secondary: #475569;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', -apple-system, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ── */
+  .nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .nav-logo {
+    font-family: 'Source Serif 4', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+    letter-spacing: -0.3px;
+  }
+  .nav-logo span { color: var(--accent); }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .nav-badge {
+    font-size: 11px;
+    color: var(--slate-light);
+    background: #F1F5F9;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+  .nav-phone {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    text-decoration: none;
+  }
+  .nav-phone:hover { color: var(--accent); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(170deg, var(--navy) 0%, var(--navy-mid) 55%, var(--navy-light) 100%);
+    color: white;
+    padding: 52px 24px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent-bright);
+    margin-bottom: 20px;
+    backdrop-filter: blur(4px);
+  }
+  .hero-badge .dot {
+    width: 7px; height: 7px;
+    background: var(--green);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+  .hero h1 {
+    font-family: 'Source Serif 4', serif;
+    font-size: clamp(28px, 4.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+  }
+  .hero p {
+    font-size: 17px;
+    color: rgba(255,255,255,0.8);
+    max-width: 580px;
+    margin: 0 auto 28px;
+    line-height: 1.65;
+  }
+  .hero-reassurance {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .hero-pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.75);
+  }
+  .hero-pill .icon {
+    font-size: 15px;
+  }
+
+  /* ── MAIN CONTENT ── */
+  .main {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 56px;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .main { grid-template-columns: 1fr; gap: 40px; }
+    .booking-col { position: static !important; }
+  }
+
+  /* ── LEFT COLUMN ── */
+  .content-col h2 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 14px;
+    letter-spacing: -0.3px;
+  }
+  .content-col > p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  /* What we'll cover */
+  .discuss-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 36px;
+  }
+  @media (max-width: 600px) {
+    .discuss-grid { grid-template-columns: 1fr; }
+  }
+  .discuss-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    transition: border-color 0.2s;
+  }
+  .discuss-item:hover { border-color: var(--accent); }
+  .discuss-icon {
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-size: 15px;
+  }
+  .discuss-icon.blue { background: #EFF6FF; }
+  .discuss-icon.green { background: #ECFDF5; }
+  .discuss-icon.amber { background: #FFFBEB; }
+  .discuss-icon.purple { background: #F5F3FF; }
+  .discuss-item h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+  .discuss-item p {
+    font-size: 12.5px;
+    color: var(--slate);
+    margin-bottom: 0;
+    line-height: 1.45;
+  }
+
+  /* Scarcity */
+  .scarcity-box {
+    background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+    border: 1px solid #FDE68A;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 32px;
+  }
+  .scarcity-box h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #92400E;
+    margin-bottom: 6px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .scarcity-box p {
+    font-size: 13px;
+    color: #78350F;
+    margin-bottom: 0;
+    line-height: 1.55;
+  }
+
+  /* Cost */
+  .cost-frame {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 32px;
+  }
+  .cost-frame h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .cost-range {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    margin-bottom: 8px;
+  }
+  .cost-range .amount {
+    font-family: 'Source Serif 4', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .cost-range .sep { color: var(--slate-light); font-size: 20px; }
+  .cost-frame .note {
+    font-size: 12.5px;
+    color: var(--slate);
+    line-height: 1.5;
+  }
+
+  /* FAQ / Objection cards */
+  .objection-section { margin-bottom: 32px; }
+  .objection-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: border-color 0.2s;
+  }
+  .objection-card:hover { border-color: var(--accent); }
+  .objection-q {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .objection-q::before {
+    content: 'Q';
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px; height: 22px;
+    background: var(--navy);
+    color: white;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .objection-a {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    padding-left: 30px;
+    line-height: 1.55;
+  }
+  .objection-a strong { color: var(--text); }
+  .objection-a em { font-style: italic; }
+
+  /* Trust */
+  .trust-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .trust-badge {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+  .trust-badge .check { color: var(--green); font-size: 14px; }
+
+  /* Other services bridge */
+  .services-bridge {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 32px;
+  }
+  .services-bridge h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  .services-bridge p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    line-height: 1.5;
+  }
+  .service-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .service-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: var(--bg);
+    text-decoration: none;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s;
+  }
+  .service-link:hover { background: var(--accent-soft); color: var(--accent); }
+  .service-link .sicon { font-size: 16px; }
+
+  /* ── RIGHT COLUMN: BOOKING ── */
+  .booking-col {
+    position: sticky;
+    top: 80px;
+  }
+  .booking-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  }
+  .booking-header {
+    background: var(--navy);
+    color: white;
+    padding: 20px 24px;
+    text-align: center;
+  }
+  .booking-header h3 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .booking-header p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.65);
+  }
+  .booking-details {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    gap: 12px;
+  }
+  .booking-detail {
+    flex: 1;
+    text-align: center;
+    padding: 10px 6px;
+    background: var(--bg);
+    border-radius: 8px;
+  }
+  .booking-detail .icon { font-size: 17px; margin-bottom: 3px; }
+  .booking-detail .val {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .booking-detail .lbl {
+    font-size: 10px;
+    color: var(--slate);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+
+  /* Calendar */
+  .calendar-area { padding: 18px 24px; }
+  .cal-month {
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--navy);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+  .cal-month .arrow {
+    width: 28px; height: 28px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    color: var(--slate);
+    font-size: 14px;
+    background: white;
+    transition: background 0.2s;
+  }
+  .cal-month .arrow:hover { background: var(--bg); }
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    gap: 3px;
+  }
+  .cal-grid .day-label {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--slate-light);
+    text-transform: uppercase;
+    padding-bottom: 6px;
+  }
+  .cal-grid .day {
+    font-size: 13px;
+    padding: 7px 0;
+    border-radius: 7px;
+    cursor: pointer;
+    color: var(--text);
+    font-weight: 500;
+    transition: all 0.15s;
+  }
+  .cal-grid .day:hover { background: #EFF6FF; color: var(--accent); }
+  .cal-grid .day.past { color: #CBD5E1; cursor: default; }
+  .cal-grid .day.past:hover { background: transparent; color: #CBD5E1; }
+  .cal-grid .day.selected {
+    background: var(--accent);
+    color: white;
+    font-weight: 700;
+  }
+  .cal-grid .day.available { position: relative; }
+  .cal-grid .day.available::after {
+    content: '';
+    width: 4px; height: 4px;
+    background: var(--green);
+    border-radius: 50%;
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .slots-area { padding: 0 24px 20px; }
+  .slots-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--slate);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  .time-slots {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .time-slot {
+    padding: 9px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .time-slot:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: #EFF6FF;
+  }
+  .time-slot.selected {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: white;
+  }
+
+  .booking-footer {
+    padding: 14px 24px 18px;
+    border-top: 1px solid var(--border);
+  }
+  .booking-footer .note {
+    font-size: 12px;
+    color: var(--slate);
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  /* ── SECONDARY CTAs BELOW BOOKING CARD ── */
+  .alt-actions {
+    margin-top: 16px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .alt-actions h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  .alt-action {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.2s;
+    margin-bottom: 4px;
+  }
+  .alt-action:last-child { margin-bottom: 0; }
+  .alt-action:hover { background: var(--bg); }
+  .alt-action .aicon {
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+  .alt-action .aicon.blue { background: #EFF6FF; }
+  .alt-action .aicon.green { background: #ECFDF5; }
+  .alt-action .aicon.amber { background: #FFFBEB; }
+  .alt-action .alabel { font-weight: 600; color: var(--navy); }
+  .alt-action .adesc { font-size: 11.5px; color: var(--slate); }
+
+  /* ── BOTTOM STRIP ── */
+  .bottom-strip {
+    background: var(--navy);
+    color: white;
+    padding: 40px 24px;
+    text-align: center;
+  }
+  .bottom-strip h3 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .bottom-strip p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .bottom-strip strong { color: rgba(255,255,255,0.9); }
+
+  /* ── MOCKUP BANNER ── */
+  .design-note {
+    background: #FEF3C7;
+    border-bottom: 2px solid #FDE68A;
+    padding: 12px 24px;
+    text-align: center;
+    font-size: 13px;
+    color: #92400E;
+    font-weight: 500;
+  }
+  .design-note strong { font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="design-note">
+  <strong>MOCKUP v2</strong> — Proposed redesign for mnsgroup.com/level-2-assessment-booking. All content and layout are recommendations. Calendar is illustrative.
+</div>
+
+<!-- Nav -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">MNS<span>GROUP</span></a>
+    <div class="nav-right">
+      <span class="nav-badge">Authorized C3PAO</span>
+      <a href="tel:8886406674" class="nav-phone">888-640-MNSG</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Scheduling Now for Q2 & Q3 2026
+    </div>
+    <h1>Book a Brief CMMC Level 2 Assessment Call</h1>
+    <p>Talk with the MNS Group assessment team about your timeline, scope, readiness, and questions. Whether you're ready to schedule an assessment or still figuring out what applies to you — this is the right first step.</p>
+    <div class="hero-reassurance">
+      <span class="hero-pill"><span class="icon">⏱</span> 15 minutes</span>
+      <span class="hero-pill"><span class="icon">🎯</span> No obligation</span>
+      <span class="hero-pill"><span class="icon">🛡️</span> Assessment team member</span>
+      <span class="hero-pill"><span class="icon">🏭</span> Built for defense contractors</span>
+    </div>
+  </div>
+</section>
+
+<!-- Main -->
+<main class="main">
+
+  <!-- LEFT COLUMN -->
+  <div class="content-col">
+
+    <h2>On This Call, You Can:</h2>
+    <p>This is a focused, practical conversation — not a sales pitch. Whether you're the CEO, an IT director, or a compliance lead, we'll meet you where you are.</p>
+
+    <div class="discuss-grid">
+      <div class="discuss-item">
+        <div class="discuss-icon blue">📋</div>
+        <div>
+          <h4>Understand What Applies to You</h4>
+          <p>Not sure if you need Level 1 or Level 2? We'll help you figure that out based on your contracts.</p>
+        </div>
+      </div>
+      <div class="discuss-item">
+        <div class="discuss-icon green">⏱️</div>
+        <div>
+          <h4>Get a Real Timeline</h4>
+          <p>How long the assessment process takes and when to start based on your contract deadlines.</p>
+        </div>
+      </div>
+      <div class="discuss-item">
+        <div class="discuss-icon amber">💰</div>
+        <div>
+          <h4>Scope & Rough Quote</h4>
+          <p>Ballpark costs based on your environment size, locations, and CUI boundaries.</p>
+        </div>
+      </div>
+      <div class="discuss-item">
+        <div class="discuss-icon purple">🔍</div>
+        <div>
+          <h4>Ask Anything</h4>
+          <p>The assessment process, documentation, readiness, mock assessments — whatever's on your mind.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scarcity -->
+    <div class="scarcity-box">
+      <h4>⚠️ Assessor Availability Is Tightening</h4>
+      <p>There are roughly 105 authorized C3PAOs serving 80,000+ defense contractors. With 48 CFR published and CMMC requirements now flowing into contracts, assessment demand is accelerating. The earlier you start this conversation, the more flexibility you'll have on timing.</p>
+    </div>
+
+    <!-- Cost framing -->
+    <div class="cost-frame">
+      <h4>What Does a Level 2 Assessment Typically Cost?</h4>
+      <div class="cost-range">
+        <span class="amount">$30K</span>
+        <span class="sep">–</span>
+        <span class="amount">$60K</span>
+      </div>
+      <p class="note">For most small to mid-size defense contractors. Final cost depends on the size and complexity of your technical environment, number of locations in scope, and CUI boundaries. No surprises — we'll scope it clearly on the call before you commit to anything.</p>
+    </div>
+
+    <!-- Objections -->
+    <div class="objection-section">
+      <h2>Questions We Hear Every Day</h2>
+
+      <div class="objection-card">
+        <div class="objection-q">"Our IT company is handling CMMC for us."</div>
+        <p class="objection-a">That's great — your IT provider or MSP is the right resource to help you <em>get ready</em> by implementing controls and building documentation. But CMMC Level 2 certification <strong>requires a separate, third-party assessment from an authorized C3PAO</strong>. Your IT provider prepares you; we certify you. They can't be the same organization — think of it like an independent audit.</p>
+      </div>
+
+      <div class="objection-card">
+        <div class="objection-q">"We think we can self-certify this year."</div>
+        <p class="objection-a">Self-assessment is an option for <strong>CMMC Level 1</strong> (17 controls, FCI only). If your contracts involve Controlled Unclassified Information (CUI) — and most DoD contracts do — you'll need <strong>Level 2 certification from a C3PAO</strong>. Not sure which level applies to you? That's exactly what this call is for. And if it turns out Level 1 is right for you, we can connect you with partners who help with that at no cost.</p>
+      </div>
+
+      <div class="objection-card">
+        <div class="objection-q">"We already have a C3PAO."</div>
+        <p class="objection-a">Good — that's an important step. Many contractors talk to more than one C3PAO before committing, especially to compare timelines, approach, and pricing. If you'd ever like a second perspective, we're happy to have a quick conversation. No pressure.</p>
+      </div>
+
+      <div class="objection-card">
+        <div class="objection-q">"How long does the actual assessment take?"</div>
+        <p class="objection-a">From initial scoping meeting to certificate in hand, most organizations can expect <strong>6–10 weeks</strong>. The biggest variable is your preparation level — companies with documentation and controls already in place move significantly faster. An enclave approach can compress the timeline even further.</p>
+      </div>
+
+      <div class="objection-card">
+        <div class="objection-q">"We're a small company. Is this going to be worth it?"</div>
+        <p class="objection-a">Most of the contractors we work with have between $1M and $10M in DoD revenue. CMMC certification is quickly becoming a competitive advantage — companies that certify early will be eligible for contracts that non-certified competitors will lose. The cost of the assessment is typically a small fraction of the contract value it protects.</p>
+      </div>
+    </div>
+
+    <!-- Trust -->
+    <h2>Why MNS Group</h2>
+    <div class="trust-row">
+      <div class="trust-badge"><span class="check">✓</span> CyberAB Authorized C3PAO</div>
+      <div class="trust-badge"><span class="check">✓</span> DIBCAC Assessed</div>
+      <div class="trust-badge"><span class="check">✓</span> ISO 27001 / 9001 / 20000</div>
+      <div class="trust-badge"><span class="check">✓</span> SOC 2 Certified</div>
+      <div class="trust-badge"><span class="check">✓</span> 25+ Years Federal IT</div>
+    </div>
+    <p style="font-size: 14px; margin-bottom: 32px;">MNS Group is based in Belcamp, MD and conducts assessments for defense contractors across the country. We practice what we preach — our own operations are CMMC Level 2 certified and regularly audited by third parties. We're not just assessing you; we've been through it ourselves.</p>
+
+    <!-- Other services bridge -->
+    <div class="services-bridge">
+      <h4>Not Sure What You Need Yet?</h4>
+      <p>The assessment is one part of the CMMC journey. MNS Group also helps defense contractors get compliant and stay compliant with solutions beyond the assessment itself:</p>
+      <div class="service-links">
+        <a href="#" class="service-link"><span class="sicon">🔎</span> Mock Assessments</a>
+        <a href="#" class="service-link"><span class="sicon">🏗️</span> CMMC Enclaves</a>
+        <a href="#" class="service-link"><span class="sicon">🔧</span> Managed Services</a>
+        <a href="#" class="service-link"><span class="sicon">📄</span> Compliance Program Mgmt</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div class="booking-col">
+    <div class="booking-card">
+      <div class="booking-header">
+        <h3>Book a Call With Our Assessment Team</h3>
+        <p>Free · No Obligation · 15 Minutes</p>
+      </div>
+      <div class="booking-details">
+        <div class="booking-detail">
+          <div class="icon">🕐</div>
+          <div class="val">15 min</div>
+          <div class="lbl">Duration</div>
+        </div>
+        <div class="booking-detail">
+          <div class="icon">📞</div>
+          <div class="val">Phone</div>
+          <div class="lbl">Format</div>
+        </div>
+        <div class="booking-detail">
+          <div class="icon">🛡️</div>
+          <div class="val">CMMC</div>
+          <div class="lbl">Topic</div>
+        </div>
+      </div>
+
+      <!-- Calendar -->
+      <div class="calendar-area">
+        <div class="cal-month">
+          <span class="arrow">‹</span>
+          March 2026
+          <span class="arrow">›</span>
+        </div>
+        <div class="cal-grid">
+          <span class="day-label">Su</span>
+          <span class="day-label">Mo</span>
+          <span class="day-label">Tu</span>
+          <span class="day-label">We</span>
+          <span class="day-label">Th</span>
+          <span class="day-label">Fr</span>
+          <span class="day-label">Sa</span>
+          <span class="day past">1</span><span class="day past">2</span><span class="day past">3</span><span class="day past">4</span><span class="day past">5</span><span class="day past">6</span><span class="day past">7</span>
+          <span class="day past">8</span><span class="day past">9</span><span class="day past">10</span>
+          <span class="day available selected">11</span><span class="day available">12</span><span class="day available">13</span><span class="day">14</span>
+          <span class="day">15</span><span class="day available">16</span><span class="day available">17</span><span class="day available">18</span><span class="day available">19</span><span class="day available">20</span><span class="day">21</span>
+          <span class="day">22</span><span class="day available">23</span><span class="day available">24</span><span class="day available">25</span><span class="day available">26</span><span class="day available">27</span><span class="day">28</span>
+          <span class="day">29</span><span class="day available">30</span><span class="day available">31</span>
+        </div>
+      </div>
+
+      <div class="slots-area">
+        <div class="slots-label">Available — March 11</div>
+        <div class="time-slots">
+          <div class="time-slot">9:30 AM</div>
+          <div class="time-slot selected">10:00 AM</div>
+          <div class="time-slot">10:30 AM</div>
+          <div class="time-slot">11:00 AM</div>
+          <div class="time-slot">1:00 PM</div>
+          <div class="time-slot">1:30 PM</div>
+          <div class="time-slot">2:00 PM</div>
+          <div class="time-slot">3:00 PM</div>
+        </div>
+      </div>
+
+      <div class="booking-footer">
+        <p class="note">You'll speak with an MNS Group assessment team member who can answer your questions, walk through scope, and discuss timing. No hard sell.</p>
+      </div>
+    </div>
+
+    <!-- Secondary CTAs -->
+    <div class="alt-actions">
+      <h4>Not Ready to Book?</h4>
+
+      <a href="#" class="alt-action">
+        <div class="aicon blue">📺</div>
+        <div>
+          <div class="alabel">Watch Our Monthly CMMC Webinar</div>
+          <div class="adesc">Live Q&A with MNS assessors — next session coming soon</div>
+        </div>
+      </a>
+
+      <a href="#" class="alt-action">
+        <div class="aicon green">📧</div>
+        <div>
+          <div class="alabel">Send Me Info Instead</div>
+          <div class="adesc">Get a quick overview of the assessment process by email</div>
+        </div>
+      </a>
+
+      <a href="#" class="alt-action">
+        <div class="aicon amber">📄</div>
+        <div>
+          <div class="alabel">Download: CMMC Assessment Readiness Guide</div>
+          <div class="adesc">What to prepare before your Level 2 assessment</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+</main>
+
+<!-- Bottom -->
+<section class="bottom-strip">
+  <h3>Prefer to talk now?</h3>
+  <p>Call us directly at <strong>888-640-MNSG (6674)</strong> or email <strong>info@mnsgroup.com</strong><br>MNS Group · 4690 Millennium Drive, Suite 400 · Belcamp, MD 21017</p>
+</section>
+
+</body>
+</html>
